@@ -1,10 +1,12 @@
-### Hi, im maxo, welcome to my github 😎!
+### Hi, I'm maxo, welcome to my github 😎!
 
 <img src="https://images-wixmp-ed30a86b8c4ca887773594c2.wixmp.com/f/3321c70e-a1a8-4754-9c16-dde2c745e9c4/d3grmf7-73c11cd6-ff1e-4a11-9544-be9acc9b41d8.png?token=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJzdWIiOiJ1cm46YXBwOjdlMGQxODg5ODIyNjQzNzNhNWYwZDQxNWVhMGQyNmUwIiwiaXNzIjoidXJuOmFwcDo3ZTBkMTg4OTgyMjY0MzczYTVmMGQ0MTVlYTBkMjZlMCIsIm9iaiI6W1t7InBhdGgiOiJcL2ZcLzMzMjFjNzBlLWExYTgtNDc1NC05YzE2LWRkZTJjNzQ1ZTljNFwvZDNncm1mNy03M2MxMWNkNi1mZjFlLTRhMTEtOTU0NC1iZTlhY2M5YjQxZDgucG5nIn1dXSwiYXVkIjpbInVybjpzZXJ2aWNlOmZpbGUuZG93bmxvYWQiXX0.ohJy1B99SirTFRz4JA0DN4KYeU2mCg8idWiHUQWubBA" width="180" height="160" alt="Picture of a pokemon">
 
 <hr />
 
-🍃 My name is Maximo Utrera. I am a Software & Computer Engineer 🖥️ with a passion for software development and a strong foundation in various programming languages and technologies. I have dedicated myself to honing my skills through academic courses, personal projects, and professional experiences and I am committed to applying this knowledge to solve real-world problems and create innovative solutions 😄.
+👋 I'm Máximo Utrera, a Computer Engineer 🖥️ specializing in distributed systems and cloud infrastructure. I design scalable, fault-tolerant architectures, from service design and infrastructure as code to CI/CD and observability. I also build agentic AI systems with security at their core, through sandboxing, guardrails and least-privilege access.
+
+When I want to disconnect and take a break, I enjoy making fun, creative games 😄.
 
 #### More Info
 
